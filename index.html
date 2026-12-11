@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a12">
+  <meta name="description" content="The portfolio of Prathamesh Ingole, an AI and machine learning engineering student at REVA University.">
+  <title>Prathamesh Ingole | AI / ML Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--bg:#090a12;--surface:#10121d;--line:#25283a;--text:#f4f3fa;--muted:#a4a6b8;--purple:#aa8cff;--blue:#6ca8ff;--mint:#95e4cd;--gutter:clamp(22px,6.2vw,96px);font-family:Manrope, sans-serif;font-synthesis:none;text-rendering:optimizeLegibility}
+    *{box-sizing:border-box}[hidden]{display:none!important}html{scroll-behavior:smooth;scroll-padding-top:82px}body{margin:0;background:var(--bg);color:var(--text);font-size:15px;line-height:1.65}button,input,textarea{font:inherit}button,a{-webkit-tap-highlight-color:transparent}a{color:inherit;text-decoration:none}button{color:inherit}::selection{background:#aa8cff55;color:white}
+    .topbar{height:74px;padding:0 var(--gutter);display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff0d;position:sticky;top:0;z-index:10;background:#090a12eF;backdrop-filter:blur(16px)}.wordmark{font-weight:800;letter-spacing:0;font-size:15px}.wordmark span{color:var(--purple)}.navlinks{display:flex;align-items:center;gap:34px;color:#c5c6d1;font-size:13px}.navlinks a:hover,.text-link:hover{color:var(--purple)}.nav-actions{display:flex;gap:10px;align-items:center}.icon-button,.button{border:1px solid var(--line);background:#11131d;border-radius:7px;min-height:42px;padding:0 15px;display:inline-flex;align-items:center;justify-content:center;gap:8px;cursor:pointer;transition:background .2s,border-color .2s,transform .2s;font-weight:700;font-size:12px}.icon-button{width:42px;padding:0}.button:hover,.icon-button:hover{border-color:#8f78cb;background:#191728;transform:translateY(-2px)}.button.primary{background:#b29aff;color:#100d19;border-color:#b29aff}.button.primary:hover{background:#c2b1ff}.button:disabled{opacity:.42;cursor:not-allowed;transform:none}.button.small{min-height:34px;padding:0 11px;font-size:11px}.button.danger:hover{border-color:#ed7d8b;color:#ff9da8}.button svg,.icon-button svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .hero{min-height:calc(100svh - 74px);position:relative;display:grid;grid-template-columns:1.08fr .92fr;align-items:center;padding:clamp(70px,10vh,120px) var(--gutter) 74px;overflow:hidden;border-bottom:1px solid #ffffff0d}.hero-copy{position:relative;z-index:2;max-width:680px}.eyebrow,.mono{font-family:"DM Mono",monospace;text-transform:uppercase;letter-spacing:0;font-size:11px;color:var(--mint)}.eyebrow{display:flex;align-items:center;gap:11px}.eyebrow:before{content:"";width:25px;height:1px;background:var(--mint)}h1{font-size:clamp(48px,7vw,100px);line-height:.98;letter-spacing:0;margin:29px 0 23px;font-weight:700}.name-accent{color:#c1a8ff}.role{font-size:clamp(17px,2.1vw,23px);color:#c1c1ce;margin:0 0 12px}.hero-summary{max-width:470px;color:var(--muted);margin:0 0 30px}.hero-actions{display:flex;gap:11px;flex-wrap:wrap}.hero-meta{display:flex;gap:18px 26px;flex-wrap:wrap;margin-top:55px;color:#c0c2d0;font-size:12px}.hero-meta span{display:flex;align-items:center;gap:9px}.meta-dot{width:6px;height:6px;border-radius:50%;background:var(--mint);box-shadow:0 0 12px #95e4cd9c}.scene-wrap{position:absolute;inset:0 0 0 46%;pointer-events:none;mask-image:linear-gradient(90deg,transparent 0%,#000 29%,#000 100%)}#scene{width:100%;height:100%;display:block}.scene-label{position:absolute;right:var(--gutter);bottom:38px;z-index:1;color:#a6a7b6;font-size:10px}
+    .section{padding:clamp(80px,10vw,138px) var(--gutter);border-bottom:1px solid #ffffff0d}.section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:25px;margin-bottom:44px}.section-kicker{color:var(--purple);font-size:11px}.section-title{font-size:clamp(32px,4vw,48px);line-height:1.1;margin:13px 0 0;letter-spacing:0}.section-intro{max-width:430px;color:var(--muted);margin:0;font-size:14px}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(38px,9vw,140px);align-items:start}.about-copy{font-size:17px;color:#d0d0dc;max-width:610px}.about-copy p{margin:0 0 20px}.about-aside{border-left:1px solid var(--line);padding-left:28px}.detail-row{padding:14px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:15px;font-size:13px}.detail-row .label{color:var(--muted)}.detail-row .value{text-align:right}
+    .projects-section{background:linear-gradient(180deg,#0b0c15 0%,#0a0b13 100%)}.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.project-card{min-height:275px;position:relative;padding:26px 26px 23px;border:1px solid var(--line);border-radius:8px;background:linear-gradient(145deg,#121421,#0e1019);display:flex;flex-direction:column;transition:transform .23s,border-color .23s,background .23s}.project-card:hover{transform:translateY(-5px);border-color:#8068b5;background:linear-gradient(145deg,#19172a,#10121c)}.project-top{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}.project-index{font-family:"DM Mono",monospace;color:#77798d;font-size:11px}.project-links{display:flex;gap:8px}.project-card h3{font-size:22px;line-height:1.25;margin:22px 0 10px}.project-description{font-size:13px;color:var(--muted);margin:0 0 22px;max-width:580px}.tag-list{display:flex;gap:7px;flex-wrap:wrap;margin-top:auto}.tag{font-family:"DM Mono",monospace;font-size:10px;color:#c3b1ff;padding:5px 8px;border:1px solid #6a568844;border-radius:4px;background:#a183ff0b}.empty-projects{border:1px dashed #38384b;border-radius:8px;min-height:235px;display:flex;flex-direction:column;justify-content:center;align-items:flex-start;padding:clamp(24px,5vw,55px);grid-column:1/-1;background:radial-gradient(ellipse at 92% 10%,#55448618,transparent 46%)}.empty-projects h3{font-size:23px;margin:0 0 8px}.empty-projects p{max-width:480px;color:var(--muted);font-size:13px;margin:0 0 19px}
+    .contact-section{display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px}.contact-section .section-title{max-width:620px}.contact-details{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.footer{padding:22px var(--gutter);display:flex;justify-content:space-between;gap:20px;align-items:center;color:#818395;font-size:11px}.footer-right{font-family:"DM Mono",monospace}
+    dialog{border:1px solid #35364b;border-radius:10px;background:#11121d;color:var(--text);width:min(590px,calc(100% - 28px));max-height:min(90svh,860px);padding:0;box-shadow:0 25px 100px #000b}dialog::backdrop{background:#05060acc;backdrop-filter:blur(5px)}.dialog-head{display:flex;justify-content:space-between;align-items:center;padding:20px 24px;border-bottom:1px solid var(--line);position:sticky;top:0;background:#11121d;z-index:1}.dialog-head h2{font-size:18px;margin:0}.dialog-body{padding:22px 24px 25px}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:11px;color:#c5c5d0;font-weight:700}.field input,.field textarea{width:100%;border:1px solid #333548;background:#0b0c14;border-radius:6px;color:var(--text);padding:11px 12px;outline:none;font-size:13px}.field input:focus,.field textarea:focus{border-color:#9b81dd}.field textarea{min-height:100px;resize:vertical}.field input[type=file]{padding:9px}.hint{font-size:10px;color:#999bad}.dialog-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:20px}.form-error{color:#ff9da8;font-size:12px;min-height:18px;margin:10px 0 0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    @media(max-width:850px){.hero{grid-template-columns:1fr}.scene-wrap{left:36%;opacity:.66}.hero-copy{max-width:630px}.about-grid{gap:45px}.navlinks{gap:20px}.hero-meta{margin-top:42px}}
+    @media(max-width:620px){.topbar{height:64px}.navlinks{gap:14px;font-size:11px}.nav-actions .button{padding:0 10px;min-height:38px}.hero{min-height:calc(91svh - 64px);padding-top:72px;padding-bottom:58px}.scene-wrap{inset:0 0 0 15%;opacity:.45;mask-image:linear-gradient(90deg,transparent,#000 45%)}h1{font-size:clamp(51px,13vw,74px);margin-top:26px}.hero-summary{max-width:380px}.hero-meta{gap:13px 19px;margin-top:38px}.scene-label{font-size:9px;bottom:18px}.section{padding-top:78px;padding-bottom:82px}.section-head{align-items:flex-start;flex-direction:column;margin-bottom:30px}.section-intro{font-size:13px}.about-grid{grid-template-columns:1fr;gap:27px}.about-copy{font-size:15px}.about-aside{padding-left:18px}.project-grid{grid-template-columns:1fr;gap:12px}.project-card{min-height:250px;padding:22px}.project-card h3{font-size:20px}.contact-section{grid-template-columns:1fr;align-items:start}.contact-section>.button{justify-self:start}.footer{align-items:flex-start;flex-direction:column;gap:5px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.dialog-body{padding:18px}.dialog-head{padding:16px 18px}}
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Prathamesh Ingole home">PI<span>.</span></a>
+    <nav class="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#projects">Projects</a><a href="#contact">Contact</a></nav>
+    <div class="nav-actions"><a class="button small" id="resumeLink" href="#" hidden>Resume <span aria-hidden="true">↗</span></a><button class="icon-button" id="profileButton" aria-label="Edit profile and links" title="Edit profile and links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="m19.4 15 .1.1a1.7 1.7 0 0 1-2.4 2.4l-.1-.1a1.7 1.7 0 0 0-2.9 1.2v.2a1.7 1.7 0 0 1-3.4 0v-.2a1.7 1.7 0 0 0-2.9-1.2l-.1.1a1.7 1.7 0 1 1-2.4-2.4l.1-.1a1.7 1.7 0 0 0-1.2-2.9H4a1.7 1.7 0 0 1 0-3.4h.2a1.7 1.7 0 0 0 1.2-2.9l-.1-.1a1.7 1.7 0 1 1 2.4-2.4l.1.1a1.7 1.7 0 0 0 2.9-1.2V2a1.7 1.7 0 0 1 3.4 0v.2a1.7 1.7 0 0 0 2.9 1.2l.1-.1a1.7 1.7 0 1 1 2.4 2.4l-.1.1a1.7 1.7 0 0 0 1.2 2.9h.2a1.7 1.7 0 0 1 0 3.4h-.2a1.7 1.7 0 0 0-1.2 2.9Z"/></svg></button></div>
+  </header>
+  <main>
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <div class="scene-wrap" aria-hidden="true"><canvas id="scene"></canvas></div>
+      <div class="hero-copy"><div class="eyebrow">AI / MACHINE LEARNING · REVA UNIVERSITY</div><h1 id="heroTitle">Prathamesh<br><span class="name-accent">Ingole.</span></h1><p class="role">AI/ML Engineer in the making</p><p class="hero-summary">Second-year engineering student exploring intelligent systems, machine learning, and the ideas that make technology useful.</p><div class="hero-actions"><a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a><a class="button" href="#contact">Get in touch</a></div><div class="hero-meta"><span><i class="meta-dot"></i>Second year</span><span>REVA University</span><span>Artificial Intelligence &amp; ML</span></div></div>
+      <div class="scene-label mono">INTERACTIVE STUDY · 01</div>
+    </section>
+    <section class="section" id="about" aria-labelledby="aboutTitle"><div class="section-head"><div><div class="section-kicker mono">01 / A LITTLE ABOUT ME</div><h2 class="section-title" id="aboutTitle">Curious by design.</h2></div><p class="section-intro">A student of AI and machine learning, building a foundation one experiment at a time.</p></div><div class="about-grid"><div class="about-copy"><p>I’m Prathamesh, a second-year AI/ML engineering student at REVA University. I’m interested in how data, algorithms, and thoughtful engineering come together to solve real problems.</p><p>This portfolio is where I’ll share the things I build, what I learn along the way, and the next questions I want to explore.</p></div><div class="about-aside"><div class="detail-row"><span class="label">Currently</span><span class="value">Second-year student</span></div><div class="detail-row"><span class="label">Studying</span><span class="value">AI &amp; Machine Learning</span></div><div class="detail-row"><span class="label">University</span><span class="value">REVA University</span></div><div class="detail-row"><span class="label">Open to</span><span class="value">Projects &amp; collaboration</span></div></div></div></section>
+    <section class="section projects-section" id="projects" aria-labelledby="projectsTitle"><div class="section-head"><div><div class="section-kicker mono">02 / SELECTED WORK</div><h2 class="section-title" id="projectsTitle">Projects in progress.</h2></div><button class="button" id="addProjectButton"><span aria-hidden="true">＋</span> Add a project</button></div><div id="projectGrid" class="project-grid" aria-live="polite"></div></section>
+    <section class="section contact-section" id="contact" aria-labelledby="contactTitle"><div><div class="section-kicker mono">03 / SAY HELLO</div><h2 class="section-title" id="contactTitle">Good ideas start with a conversation.</h2><p class="section-intro" style="margin-top:15px">Interested in a project or want to talk about AI and machine learning? Reach out.</p><div class="contact-details" id="contactLinks"></div></div><button class="button" id="contactEditButton">Add contact details</button></section>
+  </main>
+  <footer class="footer"><span>© <span id="year"></span> Prathamesh Ingole</span><span class="footer-right">BUILT WITH CURIOSITY</span></footer>
+
+  <dialog id="profileDialog"><form id="profileForm"><div class="dialog-head"><h2>Edit profile &amp; links</h2><button class="icon-button close-dialog" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div><div class="dialog-body"><div class="form-grid"><div class="field full"><label for="bioInput">Short introduction</label><textarea id="bioInput" maxlength="500" placeholder="A few words about what you are learning and building"></textarea></div><div class="field"><label for="emailInput">Email address</label><input id="emailInput" type="email" autocomplete="email" placeholder="you@example.com"></div><div class="field"><label for="githubInput">GitHub profile URL</label><input id="githubInput" type="url" placeholder="https://github.com/your-name"></div><div class="field full"><label for="linkedinInput">LinkedIn profile URL</label><input id="linkedinInput" type="url" placeholder="https://linkedin.com/in/your-name"></div><div class="field full"><label for="resumeInput">Resume file</label><input id="resumeInput" type="file" accept=".pdf,.doc,.docx"><span class="hint" id="resumeStatus">No resume uploaded. The Resume button remains hidden until a file is selected.</span></div></div><p class="form-error" id="profileError" role="alert"></p><div class="dialog-actions"><button class="button" type="button" id="removeResumeButton" hidden>Remove resume</button><button class="button" type="button" id="cancelProfile">Cancel</button><button class="button primary" type="submit">Save profile</button></div></div></form></dialog>
+
+  <dialog id="projectDialog"><form id="projectForm"><div class="dialog-head"><h2 id="projectDialogTitle">Add a project</h2><button class="icon-button close-dialog" type="button" aria-label="Close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button></div><div class="dialog-body"><input id="projectId" type="hidden"><div class="form-grid"><div class="field full"><label for="projectName">Project name</label><input id="projectName" maxlength="70" required></div><div class="field full"><label for="projectDescription">Description</label><textarea id="projectDescription" maxlength="600" required placeholder="What does it do, and what did you learn building it?"></textarea></div><div class="field full"><label for="projectTags">Technology tags</label><input id="projectTags" maxlength="140" required placeholder="Python, scikit-learn, Flask"><span class="hint">Separate each technology with a comma.</span></div><div class="field full"><label for="projectUrl">Project URL <span class="hint">(optional)</span></label><input id="projectUrl" type="url" placeholder="https://..."></div></div><p class="form-error" id="projectError" role="alert"></p><div class="dialog-actions"><button class="button" type="button" id="cancelProject">Cancel</button><button class="button primary" type="submit">Save project</button></div></div></form></dialog>
+
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js"}}</script>
+  <script type="module">
+    import * as THREE from 'three';
+
+    const storageKey = 'prathamesh-portfolio-v1';
+    const defaults = { bio: 'Second-year engineering student exploring intelligent systems, machine learning, and the ideas that make technology useful.', email: '', github: '', linkedin: '', projects: [] };
+    let profile = readProfile();
+    const $ = (selector) => document.querySelector(selector);
+    const profileDialog = $('#profileDialog');
+    const projectDialog = $('#projectDialog');
+    const projectGrid = $('#projectGrid');
+    const safeText = (value) => String(value).replace(/[&<>"']/g, (char) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[char]);
+    const safeUrl = (value) => { try { const url = new URL(value); return ['https:', 'http:'].includes(url.protocol) ? url.href : ''; } catch { return ''; } };
+    function readProfile() { try { return { ...defaults, ...JSON.parse(localStorage.getItem(storageKey) || '{}') }; } catch { return { ...defaults }; } }
+    function saveProfile() { localStorage.setItem(storageKey, JSON.stringify(profile)); }
+    function externalLink(url, label, icon) { return `<a class="button small" href="${safeText(url)}" target="_blank" rel="noopener noreferrer">${icon} ${label} <span aria-hidden="true">↗</span></a>`; }
+    function renderProjects() {
+      if (!profile.projects.length) {
+        projectGrid.innerHTML = '<div class="empty-projects"><div class="section-kicker mono">YOUR WORK, YOUR STORY</div><h3>Your first project goes here.</h3><p>Add a project with a clear description and the technologies you used. You can edit or remove it whenever you like.</p><button class="button primary" data-action="add">＋ Add your first project</button></div>';
+        return;
+      }
+      projectGrid.innerHTML = profile.projects.map((project, index) => {
+        const url = safeUrl(project.url || '');
+        const tags = project.tags.map((tag) => `<span class="tag">${safeText(tag)}</span>`).join('');
+        return `<article class="project-card"><div class="project-top"><span class="project-index">PROJECT / ${String(index + 1).padStart(2, '0')}</span><div class="project-links">${url ? `<a class="icon-button" href="${safeText(url)}" target="_blank" rel="noopener noreferrer" aria-label="Open ${safeText(project.name)} project" title="Open project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3h7v7M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>` : ''}<button class="icon-button" data-action="edit" data-id="${safeText(project.id)}" aria-label="Edit ${safeText(project.name)}" title="Edit project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5 4 4M4 20l4-.8L19 8a2.1 2.1 0 0 0-3-3L5 16l-1 4Z"/></svg></button><button class="icon-button" data-action="delete" data-id="${safeText(project.id)}" aria-label="Delete ${safeText(project.name)}" title="Delete project"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2m3 0-1 14H6L5 6m4 4v6m6-6v6"/></svg></button></div></div><h3>${safeText(project.name)}</h3><p class="project-description">${safeText(project.description)}</p><div class="tag-list">${tags}</div></article>`;
+      }).join('');
+    }
+    function renderContact() {
+      const links = [];
+      const email = String(profile.email || '').trim();
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) links.push(`<a class="button small" href="mailto:${safeText(email)}">Email <span aria-hidden="true">↗</span></a>`);
+      const github = safeUrl(profile.github || '');
+      const linkedin = safeUrl(profile.linkedin || '');
+      if (github) links.push(externalLink(github, 'GitHub', '⌘'));
+      if (linkedin) links.push(externalLink(linkedin, 'LinkedIn', 'in'));
+      $('#contactLinks').innerHTML = links.join('');
+      $('#contactEditButton').hidden = links.length > 0;
+      $('#resumeLink').hidden = !resumeExists;
+    }
+    let resumeExists = false;
+    const dbPromise = new Promise((resolve, reject) => {
+      const request = indexedDB.open('prathamesh-portfolio-files', 1);
+      request.onupgradeneeded = () => request.result.createObjectStore('files');
+      request.onsuccess = () => resolve(request.result);
+      request.onerror = () => reject(request.error);
+    });
+    async function fileAction(mode, file) {
+      const db = await dbPromise;
+      return new Promise((resolve, reject) => {
+        const transaction = db.transaction('files', mode === 'get' ? 'readonly' : 'readwrite');
+        const store = transaction.objectStore('files');
+        const request = mode === 'put' ? store.put(file, 'resume') : mode === 'delete' ? store.delete('resume') : store.get('resume');
+        request.onsuccess = () => resolve(request.result);
+        request.onerror = () => reject(request.error);
+      });
+    }
+    async function checkResume() {
+      try { resumeExists = Boolean(await fileAction('get')); } catch { resumeExists = false; }
+      renderContact();
+    }
+    $('#resumeLink').addEventListener('click', async (event) => {
+      event.preventDefault();
+      try {
+        const file = await fileAction('get');
+        if (!file) { resumeExists = false; renderContact(); return; }
+        const url = URL.createObjectURL(file.blob);
+        const link = document.createElement('a'); link.href = url; link.download = file.name; link.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      } catch { $('#profileError').textContent = 'Could not open the saved resume. Please upload it again.'; profileDialog.showModal(); }
+    });
+    function openProfile() {
+      $('#bioInput').value = profile.bio || '';
+      $('#emailInput').value = profile.email || '';
+      $('#githubInput').value = profile.github || '';
+      $('#linkedinInput').value = profile.linkedin || '';
+      $('#profileError').textContent = '';
+      $('#resumeInput').value = '';
+      $('#resumeStatus').textContent = resumeExists ? 'A resume file is saved and available from the Resume button.' : 'No resume uploaded. The Resume button remains hidden until a file is selected.';
+      $('#removeResumeButton').hidden = !resumeExists;
+      profileDialog.showModal();
+    }
+    $('#profileButton').addEventListener('click', openProfile);
+    $('#contactEditButton').addEventListener('click', openProfile);
+    $('#profileForm').addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const error = $('#profileError'); error.textContent = '';
+      const githubInput = $('#githubInput').value.trim();
+      const linkedinInput = $('#linkedinInput').value.trim();
+      if ((githubInput && !safeUrl(githubInput)) || (linkedinInput && !safeUrl(linkedinInput))) { error.textContent = 'Social links must be valid HTTP or HTTPS URLs.'; return; }
+      const file = $('#resumeInput').files[0];
+      if (file && (!/\.(pdf|docx?)$/i.test(file.name) || file.size === 0)) { error.textContent = 'Choose a non-empty PDF, DOC, or DOCX resume file.'; return; }
+      if (file && file.size > 12 * 1024 * 1024) { error.textContent = 'Please choose a resume smaller than 12 MB.'; return; }
+      try {
+        if (file) await fileAction('put', { name: file.name, blob: file });
+        profile.bio = $('#bioInput').value.trim() || defaults.bio;
+        profile.email = $('#emailInput').value.trim();
+        profile.github = githubInput;
+        profile.linkedin = linkedinInput;
+        saveProfile(); profileDialog.close(); renderContact();
+        const aboutCopy = $('.about-copy');
+        aboutCopy.innerHTML = `<p>${safeText(profile.bio)}</p><p>This portfolio is where I’ll share the things I build, what I learn along the way, and the next questions I want to explore.</p>`;
+      } catch { error.textContent = 'Could not save your changes in this browser. Check available storage and try again.'; }
+      await checkResume();
+    });
+    $('#removeResumeButton').addEventListener('click', async () => {
+      try { await fileAction('delete'); resumeExists = false; renderContact(); $('#resumeStatus').textContent = 'Resume removed. The Resume button is now hidden.'; $('#removeResumeButton').hidden = true; }
+      catch { $('#profileError').textContent = 'Could not remove the saved resume.'; }
+    });
+    $('#resumeInput').addEventListener('change', () => { const file = $('#resumeInput').files[0]; if (file) $('#resumeStatus').textContent = `${file.name} will be saved as your resume when you save the profile.`; });
+    function openProject(project = null) {
+      $('#projectForm').reset(); $('#projectError').textContent = '';
+      $('#projectDialogTitle').textContent = project ? 'Edit project' : 'Add a project';
+      $('#projectId').value = project?.id || '';
+      $('#projectName').value = project?.name || '';
+      $('#projectDescription').value = project?.description || '';
+      $('#projectTags').value = project?.tags?.join(', ') || '';
+      $('#projectUrl').value = project?.url || '';
+      projectDialog.showModal();
+      $('#projectName').focus();
+    }
+    $('#addProjectButton').addEventListener('click', () => openProject());
+    projectGrid.addEventListener('click', (event) => {
+      const action = event.target.closest('[data-action]');
+      if (!action) return;
+      const id = action.dataset.id;
+      if (action.dataset.action === 'add') openProject();
+      if (action.dataset.action === 'edit') openProject(profile.projects.find((project) => project.id === id));
+      if (action.dataset.action === 'delete' && confirm('Delete this project?')) { profile.projects = profile.projects.filter((project) => project.id !== id); saveProfile(); renderProjects(); }
+    });
+    $('#projectForm').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const urlInput = $('#projectUrl').value.trim();
+      if (urlInput && !safeUrl(urlInput)) { $('#projectError').textContent = 'Project URL must start with http:// or https://.'; return; }
+      const currentId = $('#projectId').value;
+      const project = { id: currentId || crypto.randomUUID(), name: $('#projectName').value.trim(), description: $('#projectDescription').value.trim(), tags: $('#projectTags').value.split(',').map((tag) => tag.trim()).filter(Boolean).slice(0, 10), url: urlInput };
+      if (!project.tags.length) { $('#projectError').textContent = 'Add at least one technology tag.'; return; }
+      if (currentId) profile.projects = profile.projects.map((item) => item.id === currentId ? project : item); else profile.projects.unshift(project);
+      try { saveProfile(); projectDialog.close(); renderProjects(); } catch { $('#projectError').textContent = 'Could not save this project. Browser storage may be full.'; }
+    });
+    document.querySelectorAll('.close-dialog').forEach((button) => button.addEventListener('click', () => button.closest('dialog').close()));
+    $('#cancelProfile').addEventListener('click', () => profileDialog.close());
+    $('#cancelProject').addEventListener('click', () => projectDialog.close());
+    document.querySelectorAll('dialog').forEach((dialog) => dialog.addEventListener('click', (event) => { if (event.target === dialog) dialog.close(); }));
+    $('#year').textContent = new Date().getFullYear();
+    renderProjects(); renderContact();
+    $('.about-copy').innerHTML = `<p>${safeText(profile.bio)}</p><p>This portfolio is where I’ll share the things I build, what I learn along the way, and the next questions I want to explore.</p>`;
+    checkResume();
+
+    const canvas = $('#scene');
+    const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let renderer, frameId = 0;
+    try {
+      renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(devicePixelRatio, 1.7));
+      renderer.setClearColor(0x000000, 0);
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(33, 1, 0.1, 100);
+      camera.position.set(0, 0, 8);
+      const group = new THREE.Group(); scene.add(group);
+      const knot = new THREE.Mesh(new THREE.TorusKnotGeometry(1.42, 0.39, 220, 32, 2, 5), new THREE.MeshPhysicalMaterial({ color: 0x9d7af1, metalness: 0.65, roughness: 0.23, clearcoat: 0.8, clearcoatRoughness: 0.17, wireframe: false }));
+      group.add(knot);
+      const inner = new THREE.Mesh(new THREE.IcosahedronGeometry(0.7, 2), new THREE.MeshStandardMaterial({ color: 0x6daaff, metalness: 0.72, roughness: 0.24, wireframe: true, transparent: true, opacity: 0.56 }));
+      group.add(inner);
+      const ring = new THREE.Mesh(new THREE.TorusGeometry(2.12, 0.008, 8, 160), new THREE.MeshBasicMaterial({ color: 0x9bead4, transparent: true, opacity: 0.7 }));
+      ring.rotation.set(1.02, 0.35, -0.3); group.add(ring);
+      const starsGeometry = new THREE.BufferGeometry(); const positions = new Float32Array(360 * 3);
+      for (let positionIndex = 0; positionIndex < positions.length; positionIndex += 3) { positions[positionIndex] = (Math.random() - 0.5) * 9; positions[positionIndex + 1] = (Math.random() - 0.5) * 7; positions[positionIndex + 2] = (Math.random() - 0.5) * 4 - 1; }
+      starsGeometry.setAttribute('position', new THREE.BufferAttribute(positions, 3));
+      scene.add(new THREE.Points(starsGeometry, new THREE.PointsMaterial({ color: 0xaaa1d8, size: 0.018, transparent: true, opacity: 0.65 })));
+      scene.add(new THREE.AmbientLight(0xaaa0ff, 1.6));
+      const keyLight = new THREE.PointLight(0x8c65ff, 32, 16); keyLight.position.set(3, 3, 5); scene.add(keyLight);
+      const rimLight = new THREE.PointLight(0x68d8dd, 22, 16); rimLight.position.set(-4, -2, 3); scene.add(rimLight);
+      const pointer = { x: 0, y: 0 };
+      window.addEventListener('pointermove', (event) => { pointer.x = (event.clientX / innerWidth - 0.5) * 0.5; pointer.y = (event.clientY / innerHeight - 0.5) * 0.35; }, { passive: true });
+      function resizeScene() { const rect = canvas.getBoundingClientRect(); if (!rect.width || !rect.height) return; renderer.setSize(rect.width, rect.height, false); camera.aspect = rect.width / rect.height; camera.position.z = rect.width < 600 ? 8.7 : 7.6; camera.updateProjectionMatrix(); }
+      const resizeObserver = new ResizeObserver(resizeScene); resizeObserver.observe(canvas.parentElement); resizeScene();
+      const clock = new THREE.Clock();
+      function animate() { frameId = requestAnimationFrame(animate); const time = clock.getElapsedTime(); group.rotation.y += 0.0026; group.rotation.x = Math.sin(time * 0.28) * 0.13 - pointer.y * 0.28; group.rotation.z = pointer.x * 0.24; knot.rotation.x = Math.sin(time * 0.33) * 0.14; inner.rotation.y -= 0.005; renderer.render(scene, camera); }
+      if (!reducedMotion) animate(); else renderer.render(scene, camera);
+      document.addEventListener('visibilitychange', () => { if (document.hidden) cancelAnimationFrame(frameId); else if (!reducedMotion) animate(); });
+    } catch (error) { console.error('3D scene could not be initialized:', error); canvas.hidden = true; }
+  </script>
+</body>
+</html>
